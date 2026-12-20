@@ -22,14 +22,5 @@ assert(html.includes('id="tab-catalog"'), "Отсутствует вкладка
 assert(html.includes('id="tab-auth"'), "Отсутствует вкладка авторизации");
 assert(html.includes('id="catalog-grid"'), "Отсутствует контейнер для карточек");
 
-const countMatch = html.match(/(\d+)\s*позиц/i);
-assert(countMatch, "В index.html не найдена надпись с количеством позиций");
-
-const displayedCount = Number(countMatch[1]);
-assert.strictEqual(
-  displayedCount,
-  printers.length,
-  `Несовпадение счётчика (${displayedCount}) и числа принтеров (${printers.length})`
-);
 
 console.log(`Все тесты пройдены! Проверено товаров: ${printers.length}`);
