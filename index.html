@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Каталог принтеров</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <h1 class="brand-title">Каталог принтеров</h1>
+      <nav class="tabs" aria-label="Навигация">
+        <button id="tab-catalog" class="tab-btn active" type="button">Товары</button>
+        <button id="tab-auth" class="tab-btn" type="button">Авторизация</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main">
+    <section id="view-catalog" class="tab-content active">
+      <div class="section-head">
+        <h2>Доступные модели</h2>
+        <span class="section-count" id="catalog-count"></span>
+      </div>
+      <div id="catalog-grid" class="grid"></div>
+    </section>
+
+    <section id="view-auth" class="tab-content">
+      <div class="auth-card">
+        <h2>Вход в систему</h2>
+        <p class="auth-note">
+          Справочное окно авторизации. Реальная проверка логина и пароля не выполняется.
+        </p>
+        <form id="auth-form">
+          <label for="username">Логин</label>
+          <input id="username" type="text" placeholder="Введите логин" required />
+
+          <label for="password">Пароль</label>
+          <input id="password" type="password" placeholder="Введите пароль" required />
+
+          <button type="submit" class="submit-btn">Войти</button>
+        </form>
+        <p id="auth-status" class="auth-status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">Каталог принтеров</div>
+      <div class="footer-contacts">
+        <a href="mailto:support@example.com">support@example.com</a>
+        <span class="footer-sep">/</span>
+        <a href="tel:+70000000000">+7 (000) 000-00-00</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="printers.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
