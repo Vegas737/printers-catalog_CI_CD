@@ -23,7 +23,7 @@ const printers = [
     model: "HP LaserJet Pro M404dn",
     brand: "HP",
     price: 28900,
-    year: 2023,
+    year: 1949,
     image: makePrinterSvg("HP", "M404DN")
   },
   {
